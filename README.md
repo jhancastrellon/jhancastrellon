@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile.svg?v=20261221" alt="Jhan Castrellón, terminal-style profile" width="100%">
+  <img src="./profile-v2.svg" alt="Jhan Castrellón, terminal-style profile" width="100%">
 </p>
 
 <p align="center">
